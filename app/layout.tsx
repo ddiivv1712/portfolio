@@ -6,19 +6,19 @@ import { Analytics } from "./components/analytics";
 
 export const metadata: Metadata = {
   title: {
-    default: "chronark.com",
-    template: "%s | chronark.com",
+    default: "Divyansh Devanand - Portfolio",
+    template: "%s | Divyansh Devanand",
   },
-  description: "Co-founder of unkey.dev and founder of planetfall.io",
+  description: " Aspiring IT Student specializing in Cybersecurity and Full-Stack Development. ISC2 CC Certified with experience in penetration testing, web development, and cloud technologies.",
   openGraph: {
-    title: "chronark.com",
+    title: "Divyansh Devanand - Portfolio",
     description:
-      "Co-founder of unkey.dev and founder of planetfall.io",
-    url: "https://chronark.com",
-    siteName: "chronark.com",
+      "Aspiring IT Student specializing in Cybersecurity and Full-Stack Development. ISC2 CC Certified with experience in penetration testing, web development, and cloud technologies.",
+    url: "https://divyanshdevanand.com",
+    siteName: "Divyansh Devanand",
     images: [
       {
-        url: "https://chronark.com/og.png",
+        url: "https://divyanshdevanand.com/og.png",
         width: 1920,
         height: 1080,
       },
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     },
   },
   twitter: {
-    title: "Chronark",
+    title: "Divyansh Devanand",
     card: "summary_large_image",
   },
   icons: {
